@@ -557,8 +557,6 @@
         if (paidLocked) {
             mActions.appendChild(btn(BASE + (item.buyUrl || 'podpiska/'), 'Получить доступ на сайте', 'btn--primary', false, 'paid_click'));
             mActions.appendChild(btn(VK_DONATE, 'Оформить во ВКонтакте (донат)', 'btn--donate', false, 'paid_click'));
-            mNote.innerHTML = 'Доступ ко всем платным материалам — <strong>990 ₽ один раз и навсегда</strong>. ' +
-                'Если код уже есть — нажмите «Ввести код».';
             var code = document.createElement('button');
             code.type = 'button';
             code.className = 'modal__code';
